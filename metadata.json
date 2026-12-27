@@ -1,0 +1,6 @@
+{
+  "name": "TaskPlanet Social",
+  "description": "Mini Social Post Application inspired by the TaskPlanet Social feed, built with React, Material UI v5, React Router v6, and Axios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
